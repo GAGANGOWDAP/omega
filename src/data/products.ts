@@ -1,3 +1,4 @@
+import { withBasePath } from '@/lib/site-config';
 export interface SyrupProduct {
   id: number;
   slug: string;
@@ -32,8 +33,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#4a1259',
-    image: '/images/products/bottles-transparent/jamun.png',
-    bottleImage: '/images/products/bottles-transparent/jamun.png',
+    image: withBasePath('/images/products/bottles-transparent/jamun.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/jamun.png'),
   },
   {
     id: 2,
@@ -48,8 +49,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#f5c518',
-    image: '/images/products/bottles-transparent/limoncello.png',
-    bottleImage: '/images/products/bottles-transparent/limoncello.png',
+    image: withBasePath('/images/products/bottles-transparent/limoncello.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/limoncello.png'),
   },
   {
     id: 3,
@@ -64,8 +65,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#ff8c00',
-    image: '/images/products/bottles-transparent/triple-sec.png',
-    bottleImage: '/images/products/bottles-transparent/triple-sec.png',
+    image: withBasePath('/images/products/bottles-transparent/triple-sec.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/triple-sec.png'),
   },
   {
     id: 4,
@@ -80,8 +81,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Chilli Extract, Permitted Class II Preservative (INS 202).',
     color: '#e85d3a',
-    image: '/images/products/bottles-transparent/guava-chilli.png',
-    bottleImage: '/images/products/bottles-transparent/guava-chilli.png',
+    image: withBasePath('/images/products/bottles-transparent/guava-chilli.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/guava-chilli.png'),
   },
   {
     id: 5,
@@ -96,8 +97,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#ff6b6b',
-    image: '/images/products/bottles-transparent/paloma-grapefruit.png',
-    bottleImage: '/images/products/bottles-transparent/paloma-grapefruit.png',
+    image: withBasePath('/images/products/bottles-transparent/paloma-grapefruit.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/paloma-grapefruit.png'),
   },
   {
     id: 6,
@@ -112,8 +113,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#6db56d',
-    image: '/images/products/bottles-transparent/cucumber.png',
-    bottleImage: '/images/products/bottles-transparent/cucumber.png',
+    image: withBasePath('/images/products/bottles-transparent/cucumber.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/cucumber.png'),
   },
   {
     id: 7,
@@ -128,8 +129,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#7cb342',
-    image: '/images/products/bottles-transparent/green-apple.png',
-    bottleImage: '/images/products/bottles-transparent/green-apple.png',
+    image: withBasePath('/images/products/bottles-transparent/green-apple.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/green-apple.png'),
   },
   {
     id: 8,
@@ -144,8 +145,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#c2185b',
-    image: '/images/products/bottles-transparent/raspberry.png',
-    bottleImage: '/images/products/bottles-transparent/raspberry.png',
+    image: withBasePath('/images/products/bottles-transparent/raspberry.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/raspberry.png'),
   },
   {
     id: 9,
@@ -160,8 +161,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#e53935',
-    image: '/images/products/bottles-transparent/strawberry.png',
-    bottleImage: '/images/products/bottles-transparent/strawberry.png',
+    image: withBasePath('/images/products/bottles-transparent/strawberry.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/strawberry.png'),
   },
   {
     id: 10,
@@ -176,8 +177,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#f9a825',
-    image: '/images/products/bottles-transparent/pineapple.png',
-    bottleImage: '/images/products/bottles-transparent/pineapple.png',
+    image: withBasePath('/images/products/bottles-transparent/pineapple.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/pineapple.png'),
   },
   {
     id: 11,
@@ -192,8 +193,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#b71c1c',
-    image: '/images/products/bottles-transparent/cherry.png',
-    bottleImage: '/images/products/bottles-transparent/cherry.png',
+    image: withBasePath('/images/products/bottles-transparent/cherry.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/cherry.png'),
   },
   {
     id: 12,
@@ -208,8 +209,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Colour (INS 133), Permitted Class II Preservative (INS 202).',
     color: '#1565c0',
-    image: '/images/products/bottles-transparent/blue-curacao.png',
-    bottleImage: '/images/products/bottles-transparent/blue-curacao.png',
+    image: withBasePath('/images/products/bottles-transparent/blue-curacao.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/blue-curacao.png'),
   },
   {
     id: 13,
@@ -224,8 +225,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Pandan Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#2e7d32',
-    image: '/images/products/bottles-transparent/pandan.png',
-    bottleImage: '/images/products/bottles-transparent/pandan.png',
+    image: withBasePath('/images/products/bottles-transparent/pandan.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/pandan.png'),
   },
   {
     id: 14,
@@ -240,8 +241,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#d32f2f',
-    image: '/images/products/bottles-transparent/grenadine.png',
-    bottleImage: '/images/products/bottles-transparent/grenadine.png',
+    image: withBasePath('/images/products/bottles-transparent/grenadine.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/grenadine.png'),
   },
   {
     id: 15,
@@ -256,8 +257,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#e8a0bf',
-    image: '/images/products/bottles-transparent/litchi.png',
-    bottleImage: '/images/products/bottles-transparent/litchi.png',
+    image: withBasePath('/images/products/bottles-transparent/litchi.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/litchi.png'),
   },
   {
     id: 16,
@@ -272,8 +273,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Flavour, Cream Powder, Citric Acid (INS 330), Permitted Class II Preservative (INS 202).',
     color: '#795548',
-    image: '/images/products/bottles-transparent/irish-cream.png',
-    bottleImage: '/images/products/bottles-transparent/irish-cream.png',
+    image: withBasePath('/images/products/bottles-transparent/irish-cream.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/irish-cream.png'),
   },
   {
     id: 17,
@@ -288,8 +289,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#ef5350',
-    image: '/images/products/bottles-transparent/watermelon.png',
-    bottleImage: '/images/products/bottles-transparent/watermelon.png',
+    image: withBasePath('/images/products/bottles-transparent/watermelon.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/watermelon.png'),
   },
   {
     id: 18,
@@ -304,8 +305,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#ffab91',
-    image: '/images/products/bottles-transparent/peach.png',
-    bottleImage: '/images/products/bottles-transparent/peach.png',
+    image: withBasePath('/images/products/bottles-transparent/peach.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/peach.png'),
   },
   {
     id: 19,
@@ -320,8 +321,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Cinnamon Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#a1887f',
-    image: '/images/products/bottles-transparent/cinnamon.png',
-    bottleImage: '/images/products/bottles-transparent/cinnamon.png',
+    image: withBasePath('/images/products/bottles-transparent/cinnamon.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/cinnamon.png'),
   },
   {
     id: 20,
@@ -336,8 +337,8 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Fruit Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#66bb6a',
-    image: '/images/products/bottles-transparent/green-melon.png',
-    bottleImage: '/images/products/bottles-transparent/green-melon.png',
+    image: withBasePath('/images/products/bottles-transparent/green-melon.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/green-melon.png'),
   },
   {
     id: 21,
@@ -352,7 +353,7 @@ export const SYRUP_PRODUCTS: SyrupProduct[] = [
     sourceIngredientsFlagged:
       'Sugar, Water, Natural Coconut Extract, Citric Acid (INS 330), Natural Flavour, Permitted Class II Preservative (INS 202).',
     color: '#8d6e63',
-    image: '/images/products/bottles-transparent/coconut.png',
-    bottleImage: '/images/products/bottles-transparent/coconut.png',
+    image: withBasePath('/images/products/bottles-transparent/coconut.png'),
+    bottleImage: withBasePath('/images/products/bottles-transparent/coconut.png'),
   },
 ];

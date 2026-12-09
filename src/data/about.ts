@@ -1,3 +1,5 @@
+import { withBasePath } from '@/lib/site-config';
+
 export interface AboutMilestone {
   year: string;
   title: string;
@@ -49,7 +51,7 @@ export const FOUNDER_STORY = {
   name: 'MANOJ ALPHONSE',
   roleTitle: 'Founder & Beverage Connoisseur',
   image: {
-    src: '/images/founder/manoj-alphonse.jpg',
+    src: withBasePath('/images/founder/manoj-alphonse.jpg'),
     alt: 'Manoj Alphonse, Founder & Beverage Connoisseur at Omega Cocktails',
     width: 682,
     height: 1024,

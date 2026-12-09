@@ -1,7 +1,7 @@
 import type { Metadata } from 'next';
 import type { ReactNode } from 'react';
 import { anton, barlowCondensed, dmSans } from '@/lib/fonts';
-import { SITE_CONFIG } from '@/lib/site-config';
+import { SITE_CONFIG, withBasePath } from '@/lib/site-config';
 import { buildLocalBusinessJsonLd, canonicalUrl, DEFAULT_OG_IMAGE, SITE_URL } from '@/lib/seo';
 import { SiteHeader } from '@/components/layout/SiteHeader';
 import { SiteFooter } from '@/components/layout/SiteFooter';
@@ -54,8 +54,8 @@ export const metadata: Metadata = {
   },
   icons: {
     icon: [
-      { url: '/favicon.svg', type: 'image/svg+xml' },
-      { url: '/images/brand/fav.png', type: 'image/png' },
+      { url: withBasePath('/favicon.svg'), type: 'image/svg+xml' },
+      { url: withBasePath('/images/brand/fav.png'), type: 'image/png' },
     ],
   },
 };

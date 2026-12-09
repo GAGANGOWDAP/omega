@@ -1,3 +1,4 @@
+import { withBasePath } from '@/lib/site-config';
 /**
  * Verified local Omega Cocktails brand and editorial image assets.
  * Only genuine assets from omega-cocktails-master are included.
@@ -5,8 +6,8 @@
  */
 
 export const BRAND_ASSETS = {
-  logo: '/images/brand/logo.webp',
-  faviconPng: '/images/brand/fav.png',
+  logo: withBasePath('/images/brand/logo.webp'),
+  faviconPng: withBasePath('/images/brand/fav.png'),
   faviconSvg: '/favicon.svg',
 } as const;
 
@@ -25,7 +26,7 @@ export interface EditorialAsset {
 export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   {
     id: 'dbb-1',
-    src: '/images/editorial/dbb-1.webp',
+    src: withBasePath('/images/editorial/dbb-1.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -33,7 +34,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-4',
-    src: '/images/editorial/dbb-4.webp',
+    src: withBasePath('/images/editorial/dbb-4.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -41,7 +42,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-5',
-    src: '/images/editorial/dbb-5.webp',
+    src: withBasePath('/images/editorial/dbb-5.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -49,7 +50,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-7',
-    src: '/images/editorial/dbb-7.webp',
+    src: withBasePath('/images/editorial/dbb-7.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -57,7 +58,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-10',
-    src: '/images/editorial/dbb-10.webp',
+    src: withBasePath('/images/editorial/dbb-10.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -65,7 +66,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-11',
-    src: '/images/editorial/dbb-11.webp',
+    src: withBasePath('/images/editorial/dbb-11.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -73,7 +74,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-14',
-    src: '/images/editorial/dbb-14.webp',
+    src: withBasePath('/images/editorial/dbb-14.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -81,7 +82,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'dbb-16',
-    src: '/images/editorial/dbb-16.webp',
+    src: withBasePath('/images/editorial/dbb-16.webp'),
     width: 1600,
     height: 2400,
     orientation: 'portrait',
@@ -89,7 +90,7 @@ export const EDITORIAL_PHOTOS: EditorialAsset[] = [
   },
   {
     id: 'nis-3648',
-    src: '/images/editorial/nis-3648.webp',
+    src: withBasePath('/images/editorial/nis-3648.webp'),
     width: 1920,
     height: 1280,
     orientation: 'landscape',

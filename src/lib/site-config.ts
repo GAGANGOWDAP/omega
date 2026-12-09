@@ -19,6 +19,19 @@ export interface NavGroup {
  * - No Blog page.
  * - Recipes strictly gated until verified Omega recipes are supplied and approved.
  */
+export const BASE_PATH = '/omega';
+
+export function withBasePath(path: string): string {
+  if (!path || path.startsWith('http://') || path.startsWith('https://') || path.startsWith('data:')) {
+    return path;
+  }
+  const normalized = path.startsWith('/') ? path : `/${path}`;
+  if (normalized === BASE_PATH || normalized.startsWith(`${BASE_PATH}/`)) {
+    return normalized;
+  }
+  return `${BASE_PATH}${normalized}`;
+}
+
 export const SITE_CONFIG = {
   brandName: 'Omega Cocktails',
   siteUrl: 'https://omegacocktails.com',
