@@ -1,0 +1,826 @@
+/* ─── 1. Our Story Hero (Deep Teal) ─── */
+.heroBand {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  padding-block: clamp(52px, 6.5vw, 92px);
+  border-bottom: 3px solid var(--color-amber);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.05fr) minmax(0, 0.95fr);
+  gap: clamp(28px, 4.5vw, 60px);
+  align-items: center;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  animation: aboutFadeUp 460ms var(--ease-editorial) both;
+}
+
+.eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 6.4vw, 5.75rem);
+  line-height: 0.94;
+  color: var(--color-white);
+  text-shadow: 4px 5px 0 var(--color-teal-dark);
+}
+
+.heroLead {
+  max-width: 48ch;
+  font-size: clamp(1.125rem, 1.5vw, 1.32rem);
+  line-height: 1.65;
+  color: rgba(248, 244, 227, 0.94);
+}
+
+.heroVisualFrame {
+  padding: var(--space-3);
+  background-color: var(--color-amber);
+  box-shadow: var(--shadow-nav);
+  max-width: 440px;
+  width: 100%;
+  justify-self: end;
+  animation: aboutFadeUp 540ms var(--ease-editorial) both;
+}
+
+.heroImgBox {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-black);
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  display: block;
+}
+
+@keyframes aboutFadeUp {
+  from {
+    opacity: 0;
+    transform: translate3d(0, 10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+/* ─── 2. Founder Story Section (Charcoal #2A2D30 + Cream Typography) ─── */
+.founderBand {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  padding-block: clamp(64px, 7.5vw, 104px);
+}
+
+.founderSectionHeader {
+  margin-bottom: clamp(24px, 3vw, 36px);
+}
+
+.founderSectionEyebrow {
+  display: inline-block;
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.founderSplitGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.15fr);
+  gap: clamp(28px, 4.8vw, 64px);
+  align-items: start;
+}
+
+.founderPhotoCol {
+  display: flex;
+  justify-content: center;
+}
+
+.founderPhotoFrame {
+  width: 100%;
+  max-width: 430px;
+  padding: var(--space-3);
+  background-color: var(--color-teal-dark);
+  border: 2px solid var(--color-amber);
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-nav);
+}
+
+.founderPhoto {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 682 / 1024;
+  object-fit: cover;
+  object-position: center 15%;
+  border-radius: var(--radius-xs);
+  display: block;
+}
+
+.founderInfoCol {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.founderRoleBadge {
+  align-self: flex-start;
+  padding: 0.28rem 0.78rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  font-family: var(--font-condensed);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.founderName {
+  font-family: var(--font-display);
+  font-size: clamp(2.5rem, 4.8vw, 4.15rem);
+  line-height: 0.95;
+  color: var(--color-white);
+}
+
+.founderIntro {
+  font-size: clamp(1rem, 1.25vw, 1.125rem);
+  line-height: 1.72;
+  color: rgba(248, 244, 227, 0.92);
+  max-width: 60ch;
+}
+
+.highlightsBlock {
+  margin-top: var(--space-2);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.subBlockLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.highlightsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.highlightCard {
+  background-color: rgba(20, 22, 24, 0.48);
+  border: 1.5px solid var(--color-teal);
+  border-radius: var(--radius-xs);
+  padding: var(--space-4) var(--space-5);
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.highlightCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-amber);
+}
+
+.highlightMetric {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.45rem);
+  line-height: 1;
+  color: var(--color-amber);
+}
+
+.highlightDetail {
+  font-size: var(--text-sm);
+  line-height: 1.52;
+  color: rgba(248, 244, 227, 0.88);
+}
+
+.highlightsNote {
+  font-size: 0.86rem;
+  line-height: 1.5;
+  color: rgba(248, 244, 227, 0.72);
+  font-style: italic;
+}
+
+/* Founder Compact Professional Journey */
+.founderJourneyBlock {
+  margin-top: clamp(40px, 5vw, 60px);
+  padding-top: clamp(32px, 4vw, 48px);
+  border-top: 1px solid rgba(248, 244, 227, 0.16);
+}
+
+.founderSubHeader {
+  margin-bottom: var(--space-4);
+}
+
+.founderJourneyGrid {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: var(--space-3);
+}
+
+.founderJourneyCard {
+  background-color: rgba(20, 22, 24, 0.42);
+  border: 1.5px solid rgba(53, 116, 110, 0.65);
+  border-top: 3px solid var(--color-amber);
+  border-radius: var(--radius-xs);
+  padding: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  gap: 0.45rem;
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.founderJourneyCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-lime);
+}
+
+.founderJourneyPeriod {
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-amber);
+}
+
+.founderJourneySummary {
+  font-size: 0.9rem;
+  line-height: 1.52;
+  color: rgba(248, 244, 227, 0.9);
+}
+
+/* Founder Recognition + Training & Expertise */
+.founderMetaGrid {
+  margin-top: clamp(28px, 3.6vw, 44px);
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.founderMetaPanel {
+  background-color: rgba(20, 22, 24, 0.36);
+  border: 1.5px solid rgba(248, 244, 227, 0.18);
+  border-radius: var(--radius-xs);
+  padding: clamp(20px, 2.8vw, 30px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.founderMetaTitle {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: var(--color-white);
+}
+
+.founderRecognitionList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+}
+
+.founderRecognitionItem {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.25rem var(--space-4);
+  padding-bottom: var(--space-2);
+  border-bottom: 1px solid rgba(248, 244, 227, 0.12);
+}
+
+.founderRecognitionItem:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.recTitle {
+  font-family: var(--font-condensed);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+.recContext {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--color-amber);
+}
+
+.trainingBox,
+.expertiseBox {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.miniLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.trainingText {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: rgba(248, 244, 227, 0.88);
+}
+
+.expertiseChips {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.expertiseChip {
+  padding: 0.28rem 0.72rem;
+  border-radius: var(--radius-pill);
+  border: 1px solid rgba(246, 190, 0, 0.45);
+  background-color: rgba(53, 116, 110, 0.28);
+  font-family: var(--font-condensed);
+  font-size: 0.84rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+/* Shared Section Headers */
+.sectionHeaderCenter {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: clamp(32px, 4.5vw, 52px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+}
+
+.eyebrowOnLight {
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-olive-btn);
+}
+
+.headingOnLight {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-teal-dark);
+}
+
+.eyebrowOnDark {
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.headingOnDark {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-white);
+}
+
+/* ─── 3. The Omega Journey Timeline (Warm Cream Canvas) ─── */
+.journeyBand {
+  padding-block: clamp(60px, 7vw, 98px);
+}
+
+.timelineList {
+  position: relative;
+  max-width: 980px;
+  margin-inline: auto;
+  padding: 0;
+  margin-block: 0;
+  list-style: none;
+  display: flex;
+  flex-direction: column;
+  gap: clamp(20px, 3vw, 32px);
+}
+
+.timelineList::before {
+  content: '';
+  position: absolute;
+  top: 12px;
+  bottom: 12px;
+  left: 50%;
+  width: 2px;
+  background-color: var(--color-teal);
+  transform: translateX(-50%);
+}
+
+.milestoneRow {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+}
+
+.milestoneCard {
+  background-color: var(--color-white);
+  border: 2px solid var(--border-teal);
+  border-radius: var(--radius-xs);
+  padding: clamp(20px, 2.8vw, 30px);
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-card), border-color var(--transition-card);
+}
+
+.milestoneCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-teal);
+}
+
+.milestoneLeft .milestoneCard {
+  grid-column: 1;
+  margin-right: clamp(24px, 3.6vw, 44px);
+}
+
+.milestoneRight .milestoneCard {
+  grid-column: 2;
+  margin-left: clamp(24px, 3.6vw, 44px);
+}
+
+.milestoneMarker {
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background-color: var(--color-amber);
+  border: 3px solid var(--color-teal-dark);
+  transform: translate(-50%, -50%);
+  z-index: 2;
+}
+
+.milestoneYear {
+  display: inline-block;
+  padding: 0.2rem 0.65rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  margin-bottom: var(--space-3);
+}
+
+.milestoneTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  color: var(--color-teal-dark);
+  margin-bottom: var(--space-2);
+}
+
+.milestoneDesc {
+  font-size: var(--text-body);
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+/* ─── 4. Our Vision & Mission (Deep Teal Band) ─── */
+.visionBand {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  padding-block: clamp(60px, 7vw, 96px);
+}
+
+.visionGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: clamp(20px, 3vw, 36px);
+}
+
+.visionCard {
+  background-color: var(--color-teal-dark);
+  border: 2px solid rgba(246, 190, 0, 0.38);
+  border-radius: var(--radius-xs);
+  padding: clamp(28px, 4vw, 44px);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  transition: transform var(--transition-card), border-color var(--transition-card);
+}
+
+.visionCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-amber);
+}
+
+.visionIcon {
+  font-size: 2rem;
+  line-height: 1;
+  color: var(--color-amber);
+}
+
+.visionTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3vw, 2.5rem);
+  color: var(--color-white);
+}
+
+.visionStatement {
+  font-size: var(--text-lead);
+  line-height: 1.7;
+  color: rgba(248, 244, 227, 0.92);
+}
+
+/* ─── 5. Our Philosophy (Soft Cream Band) ─── */
+.philosophyBand {
+  background-color: var(--color-cream-soft);
+  color: var(--ink-primary);
+  padding-block: clamp(60px, 7vw, 96px);
+  border-top: 2px solid var(--border-teal);
+}
+
+.principlesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.principleCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background-color: var(--color-white);
+  border: 2px solid var(--border-teal);
+  border-radius: var(--radius-xs);
+  transition: transform var(--transition-card), border-color var(--transition-card);
+}
+
+.principleCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-teal);
+}
+
+.principleNum {
+  font-family: var(--font-display);
+  font-size: 1.95rem;
+  line-height: 1;
+  color: var(--color-olive-btn);
+}
+
+.principleTitle {
+  font-family: var(--font-display);
+  font-size: 1.55rem;
+  color: var(--color-teal-dark);
+}
+
+.principleLine {
+  width: 44px;
+  height: 3px;
+  background-color: var(--color-amber);
+}
+
+.principleDesc {
+  font-size: var(--text-sm);
+  line-height: 1.68;
+  color: var(--ink-secondary);
+}
+
+/* ─── 6. Awards & Certifications (Deep Teal Band) ─── */
+.awardsBand {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  padding-block: clamp(60px, 7vw, 96px);
+}
+
+.awardsList {
+  max-width: 820px;
+  margin-inline: auto;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: var(--space-4);
+}
+
+.awardCard {
+  background-color: var(--color-teal-dark);
+  border: 1.5px solid rgba(246, 190, 0, 0.34);
+  border-radius: var(--radius-xs);
+  padding: var(--space-5) var(--space-6);
+  display: flex;
+  align-items: center;
+  gap: var(--space-5);
+  transition: transform var(--transition-fast), border-color var(--transition-fast);
+}
+
+.awardCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-amber);
+}
+
+.awardYear {
+  flex-shrink: 0;
+  padding: 0.25rem 0.65rem;
+  background-color: var(--color-amber);
+  color: var(--color-black);
+  border-radius: var(--radius-xs);
+  font-family: var(--font-display);
+  font-size: 1.15rem;
+  line-height: 1.1;
+}
+
+.awardMeta {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+}
+
+.awardTitle {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  line-height: 1.12;
+  color: var(--color-white);
+}
+
+.awardOrg {
+  font-size: var(--text-sm);
+  color: rgba(248, 244, 227, 0.86);
+}
+
+/* ─── 7. Ready to Work with Us? (Golden Amber CTA Band) ─── */
+.ctaBand {
+  background-color: var(--color-amber);
+  color: var(--ink-primary);
+  padding-block: clamp(56px, 6.5vw, 88px);
+  text-align: center;
+}
+
+.ctaInner {
+  max-width: 760px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ctaTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.25rem, 4.5vw, 3.65rem);
+  color: var(--ink-primary);
+}
+
+.ctaSub {
+  max-width: 58ch;
+  font-size: var(--text-lead);
+  font-weight: 500;
+  color: var(--ink-primary);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.btnDark,
+.btnOutlineDark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.btnDark {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+.btnDark:hover {
+  background-color: var(--color-teal-dark);
+  color: var(--color-white);
+}
+
+.btnOutlineDark {
+  border: 2px solid var(--color-charcoal);
+  color: var(--ink-primary);
+}
+
+.btnOutlineDark:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+/* ─── Responsive Breakpoints ─── */
+@media (max-width: 1080px) {
+  .founderJourneyGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .founderJourneyCard:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroGrid,
+  .founderSplitGrid,
+  .founderMetaGrid,
+  .principlesGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroVisualFrame {
+    justify-self: start;
+  }
+
+  .founderPhotoCol {
+    justify-content: flex-start;
+  }
+}
+
+@media (max-width: 768px) {
+  .timelineList::before {
+    left: 16px;
+    transform: none;
+  }
+
+  .milestoneRow {
+    grid-template-columns: 1fr;
+    padding-left: 44px;
+  }
+
+  .milestoneLeft .milestoneCard,
+  .milestoneRight .milestoneCard {
+    grid-column: 1;
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .milestoneMarker {
+    left: 16px;
+    transform: translate(-50%, -50%);
+  }
+}
+
+@media (max-width: 640px) {
+  .highlightsGrid,
+  .founderJourneyGrid,
+  .visionGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .btnDark,
+  .btnOutlineDark {
+    width: 100%;
+  }
+}

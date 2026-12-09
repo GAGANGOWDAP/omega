@@ -1,0 +1,134 @@
+.section {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: clamp(26px, 2.8vw, 38px);
+  overflow: hidden;
+}
+
+.ringStage {
+  position: relative;
+  width: min(100%, 312px);
+  aspect-ratio: 1 / 1;
+  margin-inline: auto;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ringSvg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+}
+
+.ringText {
+  font-family: var(--font-condensed);
+  font-size: 16px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  fill: var(--color-amber);
+}
+
+.centerLockup {
+  position: relative;
+  z-index: 1;
+  max-width: 214px;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.4rem;
+}
+
+.centerTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.75rem, 2.9vw, 2.35rem);
+  line-height: 0.94;
+  color: var(--color-cream);
+}
+
+.centerSub {
+  font-size: 0.8rem;
+  line-height: 1.38;
+  color: rgba(248, 244, 227, 0.85);
+}
+
+.principlesGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-4);
+  margin-top: var(--space-5);
+}
+
+.principleCard {
+  padding: var(--space-4);
+  border: 1.5px solid rgba(246, 190, 0, 0.3);
+  border-radius: var(--radius-xs);
+  background-color: rgba(0, 0, 0, 0.16);
+  transition: transform var(--transition-card), border-color var(--transition-card),
+    background-color var(--transition-card);
+}
+
+.principleCard:hover {
+  transform: translateY(-2px);
+  border-color: var(--color-amber);
+  background-color: rgba(0, 0, 0, 0.24);
+}
+
+.principleNum {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-amber);
+  margin-bottom: 0.15rem;
+}
+
+.principleTitle {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  color: var(--color-cream);
+  margin-bottom: var(--space-1);
+}
+
+.principleDesc {
+  font-size: var(--text-sm);
+  line-height: 1.45;
+  color: rgba(248, 244, 227, 0.82);
+}
+
+.ctaWrap {
+  margin-top: var(--space-5);
+  display: flex;
+  justify-content: center;
+}
+
+@media (max-width: 900px) {
+  .principlesGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 480px) {
+  .ringStage {
+    width: min(100%, 284px);
+  }
+
+  .centerLockup {
+    max-width: 192px;
+  }
+
+  .centerTitle {
+    font-size: 1.65rem;
+  }
+
+  .centerSub {
+    font-size: 0.76rem;
+  }
+}

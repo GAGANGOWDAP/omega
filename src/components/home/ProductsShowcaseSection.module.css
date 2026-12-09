@@ -1,0 +1,210 @@
+.section {
+  background-color: var(--color-cream-soft);
+  min-height: 100svh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-block: clamp(24px, 2.8vw, 40px);
+  color: var(--ink-primary);
+}
+
+.headingWrap {
+  text-align: center;
+  max-width: 680px;
+  margin-inline: auto;
+  margin-bottom: var(--space-3);
+}
+
+.heading {
+  font-family: var(--font-display);
+  font-size: clamp(1.9rem, 3.3vw, 2.95rem);
+  color: var(--color-teal);
+  margin-bottom: var(--space-1);
+}
+
+.sub {
+  font-size: var(--text-lead);
+  color: var(--ink-secondary);
+}
+
+/* ─── Barcoop-Style 5-Bottle Transparent Silhouette Lineup ─── */
+.carouselRow {
+  position: relative;
+  display: grid;
+  grid-template-columns: 40px minmax(0, 1fr) 40px;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.arrowBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-olive-btn);
+  background-color: transparent;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.arrowBtn:hover {
+  background-color: rgba(102, 91, 30, 0.14);
+  color: var(--color-olive-hover);
+}
+
+.stage {
+  display: grid;
+  grid-template-columns: repeat(5, minmax(0, 1fr));
+  gap: clamp(4px, 0.9vw, 12px);
+  align-items: end;
+  padding-block: var(--space-4);
+}
+
+.bottleSlot {
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+  background: transparent;
+  height: clamp(168px, 28vh, 290px);
+  width: auto;
+  margin-inline: auto;
+  aspect-ratio: 686 / 1024;
+  transition: transform 280ms var(--ease-editorial), opacity var(--transition-fast);
+}
+
+.bottleSide {
+  transform: scale(0.93);
+  opacity: 0.92;
+}
+
+.bottleOuter {
+  transform: scale(0.86);
+  opacity: 0.86;
+}
+
+.bottleSide:hover,
+.bottleOuter:hover {
+  opacity: 1;
+  transform: scale(0.96) translateY(-4px);
+}
+
+.bottleActive {
+  transform: scale(1.15);
+  opacity: 1;
+  z-index: 2;
+}
+
+.bottleActive:hover {
+  transform: scale(1.18) translateY(-3px);
+}
+
+.bottleImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 16px 20px rgba(34, 36, 38, 0.2));
+}
+
+.bottleActive .bottleImg {
+  filter: drop-shadow(0 22px 28px rgba(34, 36, 38, 0.28));
+}
+
+.activeSpotlight {
+  margin-top: var(--space-3);
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.2rem;
+  animation: spotlightFadeIn 220ms var(--ease-editorial) both;
+}
+
+@keyframes spotlightFadeIn {
+  from {
+    opacity: 0.2;
+    transform: translate3d(0, 4px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.activeTitle {
+  font-family: var(--font-display);
+  font-size: clamp(1.65rem, 2.8vw, 2.25rem);
+  color: var(--color-teal);
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+}
+
+.activeMeta {
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-olive-btn);
+}
+
+.ctaWrap {
+  margin-top: var(--space-4);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-3);
+}
+
+.flavourSummaryLine {
+  max-width: 780px;
+  text-align: center;
+  font-family: var(--font-condensed);
+  font-size: 0.82rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+  line-height: 1.45;
+}
+
+@media (max-width: 1024px) {
+  .stage {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+
+  .bottleOuter {
+    display: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .carouselRow {
+    grid-template-columns: 38px minmax(0, 1fr) 38px;
+    gap: var(--space-2);
+  }
+
+  .arrowBtn {
+    width: 38px;
+    height: 38px;
+  }
+
+  .stage {
+    grid-template-columns: minmax(0, 1fr);
+    max-width: 268px;
+    margin-inline: auto;
+  }
+
+  .bottleSlot {
+    height: clamp(210px, 34vh, 300px);
+  }
+
+  .bottleSide {
+    display: none;
+  }
+
+  .bottleActive {
+    transform: none;
+  }
+}

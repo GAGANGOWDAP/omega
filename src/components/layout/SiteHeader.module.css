@@ -1,0 +1,329 @@
+.headerRoot {
+  position: relative;
+  z-index: 1000;
+}
+
+/* ─── Floating Cream Nav Bar (#f8f4e3) ─── */
+.floatingWrap {
+  position: relative;
+  background-color: var(--color-teal);
+  padding: var(--space-3) 0;
+}
+
+.floatingHome {
+  position: absolute;
+  top: clamp(14px, 2.2vw, 22px);
+  left: 0;
+  right: 0;
+  background-color: transparent;
+  padding: 0;
+}
+
+.navCard {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-4);
+  min-height: 68px;
+  padding: 0.625rem var(--space-6);
+  background-color: var(--color-cream);
+  border-radius: var(--radius-xs);
+  box-shadow: var(--shadow-nav);
+  transition: box-shadow var(--transition-card), transform var(--transition-card);
+}
+
+.navCardScrolled {
+  box-shadow: 0 14px 36px rgba(0, 0, 0, 0.24);
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.625rem;
+  flex-shrink: 0;
+}
+
+.logoImg {
+  width: 34px;
+  height: 34px;
+  object-fit: contain;
+  border-radius: 50%;
+  background-color: var(--color-black);
+  padding: 2px;
+}
+
+.logoWordmark {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  font-weight: 400;
+  letter-spacing: 0.03em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+  line-height: 1;
+}
+
+.desktopNav {
+  display: flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.navGroup {
+  position: relative;
+}
+
+.navTrigger,
+.navLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.25rem;
+  padding: 0.45rem 0.65rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+  white-space: nowrap;
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.navTrigger:hover,
+.navTrigger[aria-expanded='true'],
+.navLink:hover,
+.activeLink {
+  color: var(--color-teal);
+  background-color: rgba(53, 116, 110, 0.08);
+}
+
+.chevron {
+  transition: transform 180ms var(--ease-editorial);
+}
+
+.chevronOpen {
+  transform: rotate(180deg);
+}
+
+.dropdown {
+  position: absolute;
+  top: calc(100% + 10px);
+  left: 0;
+  z-index: 60;
+  min-width: 240px;
+  padding: var(--space-2);
+  border-radius: var(--radius-xs);
+  background-color: var(--color-cream);
+  border: 2px solid var(--color-teal);
+  box-shadow: var(--shadow-nav);
+  animation: dropdownReveal 170ms var(--ease-editorial) both;
+  transform-origin: top left;
+}
+
+/* Invisible hover bridge spanning the gap between trigger and menu */
+.dropdown::before {
+  content: '';
+  position: absolute;
+  top: -14px;
+  left: 0;
+  right: 0;
+  height: 14px;
+}
+
+@keyframes dropdownReveal {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -6px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.dropdownLink {
+  display: block;
+  padding: 0.5rem 0.75rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  color: var(--ink-primary);
+  transition: color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.dropdownLink:hover {
+  color: var(--color-cream);
+  background-color: var(--color-teal);
+}
+
+.actions {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-shrink: 0;
+}
+
+.ctaBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.55rem 1.15rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-olive-btn);
+  color: var(--color-white);
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  transition: background-color var(--transition-fast);
+}
+
+.ctaBtn:hover {
+  background-color: var(--color-olive-hover);
+}
+
+.menuToggle {
+  display: none;
+  align-items: center;
+  justify-content: center;
+  width: 40px;
+  height: 40px;
+  border-radius: var(--radius-xs);
+  color: var(--color-teal);
+  border: 1.5px solid var(--border-teal);
+  background-color: var(--color-white);
+}
+
+.menuToggle:hover {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+}
+
+/* ─── Mobile Drawer ─── */
+.mobileDrawer {
+  position: fixed;
+  inset: 0;
+  z-index: 1100;
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  overflow-y: auto;
+  padding-bottom: var(--space-10);
+  animation: mobileDrawerIn 210ms var(--ease-editorial) both;
+}
+
+@keyframes mobileDrawerIn {
+  from {
+    opacity: 0;
+    transform: translate3d(0, -10px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.mobileHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--space-4) var(--gutter);
+  background-color: var(--color-cream);
+  border-bottom: 2px solid var(--color-lime);
+}
+
+.mobileNav {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-1);
+  padding: var(--space-5) var(--gutter);
+}
+
+.mobileGroup {
+  border-bottom: 1px solid var(--border-cream);
+}
+
+.mobileGroupBtn {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 0.25rem;
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+.mobileSublist {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  padding: 0 0 var(--space-3) var(--space-3);
+}
+
+.mobileSublink {
+  display: block;
+  padding: 0.4rem 0.5rem;
+  font-family: var(--font-condensed);
+  font-size: 1rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(248, 244, 227, 0.88);
+}
+
+.mobileDirectLink {
+  display: block;
+  padding: 0.9rem 0.25rem;
+  border-bottom: 1px solid var(--border-cream);
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+}
+
+.mobileCta {
+  margin-top: var(--space-6);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.95rem 1.5rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-amber);
+  color: var(--color-black);
+  font-family: var(--font-condensed);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+@media (max-width: 1080px) {
+  .desktopNav,
+  .ctaBtn {
+    display: none;
+  }
+
+  .menuToggle {
+    display: inline-flex;
+  }
+}
+
+@media (max-width: 640px) {
+  .navCard {
+    padding: 0.5rem var(--space-4);
+    min-height: 60px;
+  }
+
+  .logoWordmark {
+    font-size: 1.35rem;
+  }
+}

@@ -1,0 +1,82 @@
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.78rem 1.55rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  text-decoration: none;
+  transition:
+    background-color var(--transition-card),
+    color var(--transition-card),
+    border-color var(--transition-card),
+    transform var(--transition-card);
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.primary {
+  background-color: var(--color-olive-btn);
+  color: var(--color-white);
+  border: 2px solid var(--color-olive-btn);
+}
+
+.primary:hover {
+  background-color: var(--color-olive-hover);
+  border-color: var(--color-olive-hover);
+}
+
+.dark {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  border: 2px solid var(--color-teal);
+}
+
+.dark:hover {
+  background-color: var(--color-teal-dark);
+  border-color: var(--color-teal-dark);
+}
+
+.amber {
+  background-color: var(--color-amber);
+  color: var(--ink-primary);
+  border: 2px solid var(--color-amber);
+}
+
+.amber:hover {
+  background-color: var(--color-lime);
+  border-color: var(--color-lime);
+}
+
+.outline {
+  background-color: transparent;
+  color: var(--color-teal);
+  border: 2px solid var(--color-teal);
+}
+
+.outline:hover {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+}
+
+.outlineOnDark {
+  background-color: rgba(17, 17, 17, 0.52);
+  color: var(--color-cream);
+  border: 2px solid var(--color-cream);
+}
+
+.outlineOnDark:hover {
+  background-color: var(--color-cream);
+  color: var(--color-teal);
+}

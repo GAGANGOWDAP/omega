@@ -1,0 +1,516 @@
+/* ─── Band 1: Deep Plum Hospitality Hero ─── */
+.heroBand {
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+  padding-block: clamp(40px, 5.5vw, 76px);
+  border-bottom: 3px solid var(--color-lime);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.08fr) minmax(0, 0.92fr);
+  gap: clamp(28px, 4.5vw, 60px);
+  align-items: center;
+}
+
+.heroText {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.75rem, 6vw, 5.4rem);
+  line-height: 0.95;
+  color: var(--color-white);
+  text-shadow: 4px 5px 0 var(--color-plum);
+}
+
+.heroLead {
+  max-width: 56ch;
+  font-size: var(--text-lead);
+  line-height: 1.68;
+  color: rgba(248, 244, 227, 0.92);
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-4);
+  padding-top: var(--space-1);
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-2);
+}
+
+.heroVisualFrame {
+  padding: var(--space-4);
+  background-color: var(--color-lime);
+  box-shadow: var(--shadow-nav);
+  max-width: 480px;
+  width: 100%;
+  justify-self: center;
+}
+
+.heroImgBox {
+  position: relative;
+  aspect-ratio: 4 / 3;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-black);
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 42%;
+}
+
+/* ─── Band 2: Deep Teal Hospitality Statement ─── */
+.statementBand {
+  background-color: var(--color-teal);
+  color: var(--color-cream);
+  padding-block: clamp(52px, 6.5vw, 88px);
+  text-align: center;
+}
+
+.statementInner {
+  max-width: 820px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.statementEyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.statementTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.5vw, 3.85rem);
+  line-height: 1.02;
+  color: var(--color-white);
+}
+
+.statementCopy {
+  font-size: var(--text-lead);
+  line-height: 1.72;
+  color: rgba(248, 244, 227, 0.88);
+  max-width: 64ch;
+}
+
+/* ─── Band 3: Six-Service Showcase on Cream Honeycomb Canvas ─── */
+.servicesSection {
+  padding-block: clamp(60px, 7vw, 96px);
+}
+
+.sectionHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-10);
+}
+
+.sectionTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-teal);
+}
+
+.sectionSub {
+  max-width: 58ch;
+  margin-top: var(--space-2);
+  font-size: var(--text-lead);
+  color: var(--ink-secondary);
+}
+
+.serviceGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-6);
+}
+
+.serviceCard {
+  display: flex;
+  flex-direction: column;
+  background-color: var(--color-cream-soft);
+  border: 2px solid var(--border-teal);
+  border-radius: var(--radius-none);
+  overflow: hidden;
+  box-shadow: var(--shadow-card);
+  transition: transform var(--transition-card), box-shadow var(--transition-card);
+}
+
+.serviceCard:hover {
+  transform: translateY(-3px);
+  box-shadow: var(--shadow-nav);
+}
+
+.colorFrame {
+  position: relative;
+  padding: var(--space-5);
+  aspect-ratio: 4 / 3;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-bottom: 2px solid var(--border-teal);
+}
+
+.frameLime {
+  background-color: var(--color-lime);
+}
+
+.frameCoral {
+  background-color: var(--color-coral);
+}
+
+.frameAmber {
+  background-color: var(--color-amber);
+}
+
+.frameTeal {
+  background-color: var(--color-teal);
+}
+
+.framePlum {
+  background-color: var(--color-plum);
+}
+
+.photoBox {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.24);
+  background-color: var(--color-black);
+}
+
+.cardImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  transition: transform var(--transition-base);
+}
+
+.serviceCard:hover .cardImg {
+  transform: scale(1.03);
+}
+
+.numberBadge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: 2;
+  padding: 0.25rem 0.65rem;
+  background-color: var(--color-charcoal);
+  color: var(--color-lime);
+  font-family: var(--font-display);
+  font-size: 1rem;
+  letter-spacing: 0.06em;
+}
+
+.cardBody {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: var(--space-5);
+  padding: var(--space-5);
+}
+
+.cardTitle {
+  font-family: var(--font-display);
+  font-size: 1.65rem;
+  color: var(--color-teal-dark);
+  margin-bottom: var(--space-2);
+}
+
+.cardDesc {
+  font-size: var(--text-sm);
+  line-height: 1.65;
+  color: var(--ink-secondary);
+}
+
+.featureRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-top: var(--space-4);
+}
+
+.featureChip {
+  padding: 0.22rem 0.62rem;
+  border-radius: var(--radius-pill);
+  background-color: var(--color-cream);
+  border: 1px solid var(--border-light);
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+}
+
+.detailsLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  align-self: flex-start;
+  padding: 0.6rem 1.15rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-teal);
+  color: var(--color-white);
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast);
+}
+
+.detailsLink:hover {
+  background-color: var(--color-teal-dark);
+}
+
+/* ─── Band 4: Deep Plum Hospitality Expertise Band ─── */
+.expertiseBand {
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+  padding-block: clamp(56px, 6.5vw, 92px);
+}
+
+.expertiseHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-8);
+}
+
+.expertiseTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-white);
+}
+
+.expertiseSub {
+  max-width: 58ch;
+  margin-top: var(--space-2);
+  font-size: var(--text-lead);
+  color: rgba(248, 244, 227, 0.88);
+}
+
+.pillarsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.pillarCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-6);
+  background-color: rgba(0, 0, 0, 0.16);
+  border: 1.5px solid rgba(194, 213, 44, 0.35);
+  border-radius: var(--radius-xs);
+}
+
+.pillarNum {
+  font-family: var(--font-display);
+  font-size: 1.85rem;
+  line-height: 1;
+  color: var(--color-lime);
+}
+
+.pillarTitle {
+  font-family: var(--font-display);
+  font-size: 1.5rem;
+  color: var(--color-white);
+}
+
+.pillarDesc {
+  font-size: var(--text-sm);
+  line-height: 1.68;
+  color: rgba(248, 244, 227, 0.86);
+}
+
+.academyCallout {
+  margin-top: var(--space-8);
+  padding: var(--space-5) var(--space-6);
+  background-color: var(--color-plum-deep);
+  border: 1.5px solid rgba(248, 244, 227, 0.25);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.academyText {
+  font-size: var(--text-body);
+  color: var(--color-cream);
+}
+
+.academyLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  padding: 0.65rem 1.25rem;
+  border-radius: var(--radius-xs);
+  border: 1.5px solid var(--color-lime);
+  color: var(--color-lime);
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.academyLink:hover {
+  background-color: var(--color-lime);
+  color: var(--color-black);
+}
+
+/* ─── Band 5: Warm Cream Enquiry Callout ─── */
+.ctaBand {
+  background-color: var(--color-cream);
+  color: var(--ink-primary);
+  border-top: 2px solid var(--border-teal);
+  padding-block: clamp(56px, 6.5vw, 88px);
+  text-align: center;
+}
+
+.ctaInner {
+  max-width: 720px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ctaTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.5vw, 3.65rem);
+  color: var(--color-plum);
+}
+
+.ctaSub {
+  font-size: var(--text-lead);
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.ctaActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.btnPrimary,
+.btnDark,
+.btnOutlineOnDark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.88rem 1.7rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.btnPrimary {
+  background-color: var(--color-teal);
+  color: var(--color-white);
+}
+
+.btnPrimary:hover {
+  background-color: var(--color-teal-dark);
+}
+
+.btnDark {
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+}
+
+.btnDark:hover {
+  background-color: var(--color-plum-deep);
+}
+
+.btnOutlineOnDark {
+  border: 1.5px solid var(--color-cream);
+  color: var(--color-cream);
+}
+
+.btnOutlineOnDark:hover {
+  background-color: var(--color-cream);
+  color: var(--color-teal-dark);
+}
+
+@media (max-width: 1024px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .serviceGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .pillarsGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 640px) {
+  .serviceGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .btnPrimary,
+  .btnDark,
+  .btnOutlineOnDark {
+    width: 100%;
+  }
+}

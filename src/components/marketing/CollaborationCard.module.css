@@ -1,0 +1,105 @@
+.card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  background-color: var(--color-cream-soft);
+  color: var(--ink-primary);
+  border: 2px solid var(--border-teal);
+  border-radius: var(--radius-none);
+  box-shadow: var(--shadow-card);
+  overflow: hidden;
+  transition: transform var(--transition-card), box-shadow var(--transition-card),
+    border-color var(--transition-card);
+}
+
+.card:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.16);
+  border-color: var(--color-teal);
+}
+
+.card:focus-visible {
+  outline: 3px solid var(--color-lime);
+  outline-offset: 4px;
+}
+
+/* ─── Consistent Full-Width Image Frame ─── */
+.mediaWrap {
+  position: relative;
+  width: 100%;
+  height: clamp(190px, 25vh, 240px);
+  padding: var(--space-3) var(--space-4);
+  background-color: var(--color-white);
+  border-bottom: 1px solid var(--border-light);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex-shrink: 0;
+}
+
+.mediaImg {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  transition: transform 280ms var(--ease-editorial);
+}
+
+.card:hover .mediaImg {
+  transform: scale(1.03);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .card:hover .mediaImg {
+    transform: none;
+  }
+}
+
+.body {
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end;
+  flex: 1 1 auto;
+  padding: var(--space-4) var(--space-5);
+  gap: var(--space-2);
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(1.55rem, 2.3vw, 2rem);
+  line-height: 1;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-teal-dark);
+}
+
+.footerRow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  color: var(--color-plum);
+}
+
+.ctaLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.arrowIcon {
+  flex-shrink: 0;
+  transition: transform var(--transition-fast);
+}
+
+.card:hover .arrowIcon {
+  transform: translateX(3px);
+}
+
+@media (max-width: 680px) {
+  .mediaWrap {
+    height: clamp(185px, 50vw, 230px);
+  }
+}

@@ -1,0 +1,182 @@
+.footer {
+  background-color: var(--color-teal-dark);
+  color: var(--color-cream);
+  padding: var(--space-12) 0 var(--space-8);
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-6);
+  padding-bottom: var(--space-8);
+}
+
+.enquiryGroup {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.enquiryHeading {
+  font-family: var(--font-display);
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  color: var(--color-white);
+  letter-spacing: 0.03em;
+}
+
+.enquiryBox {
+  display: inline-flex;
+  align-items: stretch;
+  border-radius: var(--radius-none);
+  overflow: hidden;
+  border: 2px solid var(--color-cream);
+}
+
+.enquiryValue {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.6rem 1rem;
+  background-color: var(--color-white);
+  color: var(--ink-primary);
+  font-size: var(--text-sm);
+  font-weight: 500;
+}
+
+.enquiryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0.6rem 1.25rem;
+  background-color: var(--color-cream);
+  color: var(--color-teal-dark);
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.enquiryCta:hover {
+  background-color: var(--color-amber);
+  color: var(--color-black);
+}
+
+.locationPill {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+  padding: 0.5rem 0.95rem;
+  border-radius: var(--radius-pill);
+  border: 1.5px solid var(--color-cream);
+  color: var(--color-cream);
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ─── Bold Horizontal Rule ─── */
+.rule {
+  height: 3px;
+  background-color: var(--color-cream);
+  margin-bottom: var(--space-6);
+}
+
+/* ─── Massive Statement Brand Wordmark ─── */
+.giantWordmark {
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 11.4vw, 10.5rem);
+  line-height: 0.92;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  text-shadow: 3px 3px 0 var(--color-lime);
+  text-align: center;
+  user-select: none;
+  margin-bottom: var(--space-8);
+}
+
+/* ─── Split Link Row ─── */
+.linkRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-8);
+  padding-bottom: var(--space-6);
+}
+
+.linkCluster {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-4) var(--space-6);
+}
+
+.navLink {
+  font-family: var(--font-condensed);
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-cream);
+  transition: color var(--transition-fast);
+}
+
+.navLink:hover {
+  color: var(--color-amber);
+}
+
+.colophon {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-4);
+  border-top: 1px solid rgba(248, 244, 227, 0.25);
+  font-size: var(--text-xs);
+  color: rgba(248, 244, 227, 0.84);
+}
+
+.colophonBrand {
+  display: inline-flex;
+  align-items: center;
+  gap: var(--space-2);
+}
+
+.colophonLogo {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background-color: var(--color-black);
+  padding: 2px;
+}
+
+.partnerLink {
+  color: var(--color-lime);
+  font-weight: 700;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  transition: color var(--transition-fast);
+}
+
+.partnerLink:hover {
+  color: var(--color-white);
+}
+
+@media (max-width: 768px) {
+  .linkRow {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+
+  .giantWordmark {
+    text-align: left;
+  }
+}

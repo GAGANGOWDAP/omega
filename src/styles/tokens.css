@@ -1,0 +1,97 @@
+/* ═══════════════════════════════════════════════════════════════════
+   OMEGA COCKTAILS — BARCOOP-INSPIRED EDITORIAL COLOUR-BLOCK TOKENS
+   ═══════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* ─── Core Reference-Aligned Colour Blocks ─── */
+  --color-charcoal:    #2a2d30;
+  --color-lime:        #c2d52c;
+  --color-lime-bright: #d0e13b;
+  --color-cream:       #f8f4e3;
+  --color-cream-soft:  #faf8f0;
+  --color-white:       #ffffff;
+
+  --color-teal:        #35746e;
+  --color-teal-dark:   #265853;
+  --color-plum:        #50283a;
+  --color-plum-deep:   #3b1c2a;
+  --color-coral:       #e94e34;
+  --color-amber:       #f6be00;
+  --color-olive-btn:   #665b1e;
+  --color-olive-hover: #4e4515;
+
+  --color-black:       #1d1f21;
+  --color-black-deep:  #141618;
+
+  /* ─── Semantic Surface & Status Tokens ─── */
+  --color-surface:     var(--color-cream-soft);
+  --color-success:     var(--color-teal);
+  --color-warning:     var(--color-amber);
+  --color-error:       var(--color-coral);
+
+  /* ─── Ink & Border Tokens ─── */
+  --ink-primary:       #222426;
+  --ink-secondary:     rgba(34, 36, 38, 0.80);
+  --ink-muted:         rgba(34, 36, 38, 0.60);
+  --ink-on-dark:       #f8f4e3;
+  --ink-on-dark-white: #ffffff;
+  --ink-on-dark-70:    rgba(248, 244, 227, 0.82);
+
+  --border-light:      rgba(34, 36, 38, 0.12);
+  --border-teal:       rgba(53, 116, 110, 0.22);
+  --border-cream:      rgba(248, 244, 227, 0.24);
+
+  /* ─── Shadows ─── */
+  --shadow-nav:        0 10px 30px rgba(0, 0, 0, 0.18);
+  --shadow-card:       0 8px 24px rgba(0, 0, 0, 0.12);
+  --shadow-hero-text:  4px 5px 0 #50283a;
+  --shadow-amber-text: 2px 3px 0 rgba(80, 40, 58, 0.28);
+
+  /* ─── Typography Scale ─── */
+  --font-display:      var(--font-anton), Impact, sans-serif;
+  --font-condensed:    var(--font-barlow-condensed), 'DM Sans', sans-serif;
+  --font-body:         var(--font-dm-sans), system-ui, -apple-system, sans-serif;
+
+  --text-hero:         clamp(2.85rem, 6.4vw, 5.75rem);
+  --text-h1:           clamp(2.5rem, 5.2vw, 4.75rem);
+  --text-h2:           clamp(2rem, 3.8vw, 3.35rem);
+  --text-h3:           clamp(1.35rem, 2vw, 1.75rem);
+  --text-h4:           1.125rem;
+  --text-lead:         clamp(1rem, 1.25vw, 1.125rem);
+  --text-body:         0.96rem;
+  --text-sm:           0.875rem;
+  --text-xs:           0.75rem;
+
+  /* ─── Spacing Scale ─── */
+  --space-1:           0.25rem;
+  --space-2:           0.5rem;
+  --space-3:           0.75rem;
+  --space-4:           1rem;
+  --space-5:           1.25rem;
+  --space-6:           1.5rem;
+  --space-8:           2rem;
+  --space-10:          2.5rem;
+  --space-12:          3rem;
+  --space-16:          4rem;
+  --space-20:          5rem;
+
+  /* ─── Layout Tokens ─── */
+  --container-max:     1320px;
+  --container-narrow:  920px;
+  --gutter:            clamp(18px, 3.5vw, 56px);
+  --section-py:        clamp(60px, 7vw, 100px);
+
+  /* ─── Radii ─── */
+  --radius-none:       0px;
+  --radius-xs:         3px;
+  --radius-sm:         6px;
+  --radius-md:         10px;
+  --radius-pill:       999px;
+
+  /* ─── Restrained CSS Transition & Editorial Motion Tokens ─── */
+  --ease-editorial:    cubic-bezier(0.22, 1, 0.36, 1);
+  --transition-fast:   180ms ease;
+  --transition-base:   250ms ease;
+  --transition-card:   220ms var(--ease-editorial);
+  --transition-reveal: 420ms var(--ease-editorial);
+}

@@ -1,0 +1,500 @@
+/* ─── Band 1: Charcoal Breadcrumb & Collection Bar ─── */
+.topBar {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  border-bottom: 3px solid var(--color-coral);
+  padding-block: clamp(16px, 2.2vw, 24px);
+}
+
+.topBarInner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-3) var(--space-6);
+}
+
+.backLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+  transition: color var(--transition-fast), transform var(--transition-fast);
+}
+
+.backLink:hover {
+  color: var(--color-white);
+  transform: translateX(-2px);
+}
+
+.breadcrumbTrail {
+  display: inline-flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  font-family: var(--font-condensed);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: rgba(248, 244, 227, 0.82);
+}
+
+.breadcrumbSep {
+  color: var(--color-amber);
+}
+
+.breadcrumbCurrent {
+  color: var(--color-white);
+}
+
+/* ─── Band 2: Hero Service Showcase (Cream Honeycomb Canvas) ─── */
+.heroSection {
+  padding-block: clamp(44px, 6vw, 84px);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(28px, 4.5vw, 64px);
+  align-items: center;
+}
+
+.colorFrame {
+  position: relative;
+  padding: var(--space-5);
+  max-width: 480px;
+  width: 100%;
+  margin-inline: auto;
+  box-shadow: var(--shadow-nav);
+}
+
+.frameLime {
+  background-color: var(--color-lime);
+}
+
+.frameCoral {
+  background-color: var(--color-coral);
+}
+
+.frameAmber {
+  background-color: var(--color-amber);
+}
+
+.frameTeal {
+  background-color: var(--color-teal);
+}
+
+.framePlum {
+  background-color: var(--color-plum);
+}
+
+.numberBadge {
+  position: absolute;
+  top: var(--space-3);
+  left: var(--space-3);
+  z-index: 2;
+  padding: 0.28rem 0.72rem;
+  background-color: var(--color-charcoal);
+  color: var(--color-lime);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: 0.06em;
+}
+
+.photoBox {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-black);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.24);
+}
+
+.serviceImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 35%;
+  transition: transform var(--transition-base);
+}
+
+.colorFrame:hover .serviceImg {
+  transform: scale(1.02);
+}
+
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-5);
+}
+
+.eyebrowRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-3);
+}
+
+.eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-teal);
+}
+
+.disciplinePill {
+  padding: 0.18rem 0.65rem;
+  background-color: var(--color-amber);
+  color: var(--color-black);
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.serviceTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.65rem, 5.2vw, 4.75rem);
+  line-height: 0.95;
+  color: var(--color-charcoal);
+}
+
+.introCopy {
+  max-width: 58ch;
+  font-size: clamp(1rem, 1.25vw, 1.15rem);
+  line-height: 1.7;
+  color: var(--ink-secondary);
+}
+
+.factsGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding: var(--space-4) var(--space-5);
+  background-color: var(--color-cream-soft);
+  border: 2px solid var(--border-teal);
+}
+
+.factItem {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+}
+
+.factLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.factValue {
+  font-family: var(--font-condensed);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--ink-primary);
+}
+
+.ctaRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  padding-top: var(--space-1);
+}
+
+.primaryCta,
+.secondaryCta {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast),
+    transform var(--transition-fast);
+}
+
+.primaryCta {
+  background-color: var(--color-coral);
+  color: var(--color-white);
+  border: 2px solid var(--color-coral);
+}
+
+.primaryCta:hover {
+  background-color: var(--color-charcoal);
+  border-color: var(--color-charcoal);
+  transform: translateY(-1px);
+}
+
+.secondaryCta {
+  background-color: var(--color-white);
+  color: var(--color-charcoal);
+  border: 2px solid var(--color-charcoal);
+}
+
+.secondaryCta:hover {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+/* ─── Band 3: What This Service Covers (Charcoal Band) ─── */
+.scopeBand {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  padding-block: clamp(56px, 6.5vw, 88px);
+}
+
+.scopeHeader {
+  max-width: 660px;
+  margin-bottom: var(--space-8);
+}
+
+.scopeTitle {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-white);
+  margin-bottom: var(--space-2);
+}
+
+.scopeSub {
+  font-size: var(--text-lead);
+  color: rgba(248, 244, 227, 0.88);
+}
+
+.activitiesGrid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.activityCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-3);
+  padding: var(--space-5);
+  background-color: rgba(0, 0, 0, 0.18);
+  border: 1.5px solid var(--color-coral);
+  border-radius: var(--radius-xs);
+}
+
+.activityIndex {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  line-height: 1;
+  color: var(--color-coral);
+}
+
+.activityTitle {
+  font-family: var(--font-display);
+  font-size: 1.38rem;
+  color: var(--color-white);
+}
+
+.activityContext {
+  font-size: var(--text-sm);
+  line-height: 1.6;
+  color: rgba(248, 244, 227, 0.82);
+}
+
+/* ─── Band 4: Coral Adjacent Service Navigation ─── */
+.discoveryBand {
+  background-color: var(--color-coral);
+  color: var(--color-black);
+  padding-block: clamp(48px, 6vw, 76px);
+}
+
+.discoveryHeader {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+  margin-bottom: var(--space-6);
+}
+
+.discoveryHeading {
+  font-family: var(--font-display);
+  font-size: var(--text-h2);
+  color: var(--color-black);
+}
+
+.allServicesLink {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-black);
+  border-bottom: 1.5px solid var(--color-black);
+  padding-bottom: 0.15rem;
+  transition: color var(--transition-fast), border-color var(--transition-fast);
+}
+
+.allServicesLink:hover {
+  color: var(--color-white);
+  border-color: var(--color-white);
+}
+
+.adjacentGrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-5);
+}
+
+.adjacentCard {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-2);
+  padding: var(--space-5);
+  background-color: var(--color-charcoal);
+  border: 2px solid var(--color-black);
+  transition: border-color var(--transition-fast), background-color var(--transition-fast);
+}
+
+.adjacentCard:hover {
+  border-color: var(--color-cream);
+  background-color: var(--color-black);
+}
+
+.adjacentDirection {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-family: var(--font-condensed);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.adjacentName {
+  font-family: var(--font-display);
+  font-size: clamp(1.45rem, 2.4vw, 2rem);
+  color: var(--color-white);
+}
+
+.adjacentDesc {
+  font-size: var(--text-sm);
+  color: rgba(248, 244, 227, 0.8);
+}
+
+/* ─── Band 5: Cream Enquiry Callout ─── */
+.enquiryBand {
+  background-color: var(--color-cream);
+  color: var(--ink-primary);
+  border-top: 2px solid var(--border-light);
+  padding-block: clamp(52px, 6.5vw, 84px);
+  text-align: center;
+}
+
+.enquiryInner {
+  max-width: 720px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.enquiryTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.4vw, 3.55rem);
+  color: var(--color-charcoal);
+}
+
+.enquirySub {
+  font-size: var(--text-lead);
+  font-weight: 500;
+  color: var(--ink-secondary);
+}
+
+.enquiryActions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+.enquiryPrimary,
+.enquirySecondary {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.9rem 1.75rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.enquiryPrimary {
+  background-color: var(--color-coral);
+  color: var(--color-white);
+}
+
+.enquiryPrimary:hover {
+  background-color: var(--color-black);
+}
+
+.enquirySecondary {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+.enquirySecondary:hover {
+  background-color: var(--color-black-deep);
+}
+
+@media (max-width: 1024px) {
+  .activitiesGrid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 900px) {
+  .heroGrid {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .factsGrid,
+  .activitiesGrid,
+  .adjacentGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .primaryCta,
+  .secondaryCta,
+  .enquiryPrimary,
+  .enquirySecondary {
+    width: 100%;
+  }
+}

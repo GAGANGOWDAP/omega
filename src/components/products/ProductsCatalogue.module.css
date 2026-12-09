@@ -1,0 +1,678 @@
+/* ─── 1. Full-Viewport Products Hero (100svh) ─── */
+.heroBand {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  min-height: 100svh;
+  display: flex;
+  align-items: center;
+  padding-block: clamp(32px, 5vw, 64px);
+  border-bottom: 3px solid var(--color-plum);
+}
+
+.heroGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 1.15fr) minmax(0, 0.85fr);
+  gap: clamp(28px, 4.5vw, 56px);
+  align-items: center;
+}
+
+.heroInner {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+}
+
+.eyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--color-lime);
+}
+
+.heroTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.85rem, 6.2vw, 5.5rem);
+  line-height: 0.95;
+  color: var(--color-white);
+  text-shadow: 3px 4px 0 var(--color-plum);
+}
+
+.heroSub {
+  max-width: 56ch;
+  font-size: var(--text-lead);
+  line-height: 1.68;
+  color: rgba(248, 244, 227, 0.9);
+}
+
+.heroMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2) var(--space-5);
+  padding-top: var(--space-1);
+  font-family: var(--font-condensed);
+  font-size: 0.9rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-amber);
+}
+
+.heroActions {
+  padding-top: var(--space-2);
+}
+
+.heroJumpBtn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 0.88rem 1.7rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-amber);
+  color: var(--color-black);
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast);
+}
+
+.heroJumpBtn:hover {
+  background-color: var(--color-lime);
+}
+
+.heroVisualFrame {
+  padding: var(--space-3);
+  background-color: var(--color-plum);
+  border: 2px solid var(--color-amber);
+  box-shadow: var(--shadow-nav);
+  max-width: 400px;
+  width: 100%;
+  justify-self: end;
+}
+
+.heroImgBox {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  max-height: 58svh;
+  overflow: hidden;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-black);
+}
+
+.heroImg {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  display: block;
+}
+
+/* ─── 2. Filter & Search Bar ─── */
+.controlsBand {
+  background-color: var(--color-cream-soft);
+  border-bottom: 1px solid var(--border-light);
+  padding-block: var(--space-4);
+}
+
+.controlsRow {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--space-4);
+}
+
+.searchWrap {
+  position: relative;
+  flex: 1 1 260px;
+  max-width: 400px;
+}
+
+.searchIcon {
+  position: absolute;
+  left: 0.9rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--color-teal);
+  pointer-events: none;
+}
+
+.searchInput {
+  width: 100%;
+  padding: 0.68rem 2.4rem 0.68rem 2.5rem;
+  background-color: var(--color-white);
+  border: 2px solid var(--border-teal);
+  border-radius: var(--radius-xs);
+  font-size: var(--text-sm);
+  color: var(--ink-primary);
+  transition: border-color var(--transition-fast);
+}
+
+.searchInput:focus {
+  outline: none;
+  border-color: var(--color-teal);
+}
+
+.clearSearch {
+  position: absolute;
+  right: 0.65rem;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 26px;
+  height: 26px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  color: var(--ink-muted);
+}
+
+.clearSearch:hover {
+  background-color: rgba(53, 116, 110, 0.1);
+  color: var(--color-teal);
+}
+
+.filterTabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-2);
+}
+
+.filterBtn {
+  padding: 0.48rem 0.9rem;
+  border-radius: var(--radius-xs);
+  border: 1.5px solid var(--border-light);
+  background-color: var(--color-white);
+  font-family: var(--font-condensed);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--color-charcoal);
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+.filterBtn:hover {
+  background-color: rgba(80, 40, 58, 0.08);
+}
+
+.filterBtnActive {
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+  border-color: var(--color-plum);
+}
+
+.countRow {
+  margin-top: var(--space-3);
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.countLine {
+  font-family: var(--font-condensed);
+  font-size: 0.86rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--ink-muted);
+}
+
+.resetInlineBtn {
+  padding: 0.25rem 0.7rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-plum);
+  color: var(--color-cream);
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+/* ─── 3. Interactive Single-Screen 21-Flavour Selector ─── */
+.selectorBand {
+  padding-block: clamp(28px, 4.5svh, 52px);
+  transition: background-color 320ms var(--ease-editorial), color 220ms var(--ease-editorial);
+}
+
+.selectorShell {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: clamp(22px, 3.6svh, 40px);
+}
+
+.showcaseGrid {
+  display: grid;
+  grid-template-columns: minmax(0, 0.92fr) minmax(0, 1.08fr);
+  gap: clamp(24px, 4vw, 52px);
+  align-items: center;
+}
+
+.mediaColumn {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.bottleStage {
+  position: relative;
+  width: 100%;
+  max-width: 380px;
+  height: clamp(290px, 50svh, 450px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.bottleImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  display: block;
+  filter: drop-shadow(0 16px 28px rgba(0, 0, 0, 0.28));
+  transition: opacity 180ms var(--ease-editorial);
+}
+
+.bottleImageActive {
+  opacity: 1;
+  z-index: 1;
+  pointer-events: auto;
+}
+
+.bottleImageHidden {
+  opacity: 0;
+  z-index: 0;
+  pointer-events: none;
+}
+
+.infoColumn {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: var(--space-3);
+  height: 450px;
+}
+
+.infoMetaRow {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+}
+
+.infoEyebrow {
+  font-family: var(--font-condensed);
+  font-size: 0.88rem;
+  font-weight: 700;
+  letter-spacing: 0.13em;
+  text-transform: uppercase;
+}
+
+.flavourCountPill {
+  padding: 0.2rem 0.6rem;
+  border-radius: var(--radius-xs);
+  background-color: var(--color-amber);
+  color: var(--color-black);
+  border: 1px solid rgba(0, 0, 0, 0.16);
+  font-family: var(--font-condensed);
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.flavourName {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 3.8vw, 3.55rem);
+  line-height: 0.96;
+}
+
+.flavourTagline {
+  font-family: var(--font-condensed);
+  font-size: 1.05rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+}
+
+.flavourDesc {
+  font-size: clamp(0.98rem, 1.18vw, 1.1rem);
+  line-height: 1.66;
+  max-width: 58ch;
+}
+
+.notesRow {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+
+.noteChip {
+  padding: 0.24rem 0.72rem;
+  border-radius: var(--radius-pill);
+  font-family: var(--font-condensed);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.factsBar {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: var(--space-3);
+  padding: var(--space-3) var(--space-4);
+  border-radius: var(--radius-xs);
+  max-width: 56ch;
+}
+
+.factCell {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.factLabel {
+  font-family: var(--font-condensed);
+  font-size: 0.74rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+}
+
+.factValue {
+  font-family: var(--font-condensed);
+  font-size: 0.95rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.flavourActions {
+  padding-top: var(--space-1);
+}
+
+.enquireBtn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.45rem;
+  padding: 0.82rem 1.55rem;
+  border-radius: var(--radius-xs);
+  font-family: var(--font-condensed);
+  font-size: 0.94rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  transition: background-color var(--transition-fast), color var(--transition-fast);
+}
+
+/* ─── Circular Numbered Selectors 1–21 ─── */
+.selectorBar {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(6px, 0.8vw, 10px);
+  padding-top: var(--space-2);
+}
+
+.numBtn {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--font-condensed);
+  font-size: 0.96rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  transition: transform var(--transition-fast), background-color var(--transition-fast),
+    color var(--transition-fast), border-color var(--transition-fast), opacity var(--transition-fast);
+}
+
+.numBtn:hover {
+  transform: translateY(-2px);
+}
+
+.numBtnDimmed {
+  opacity: 0.42;
+}
+
+.numBtnDimmed:hover {
+  opacity: 0.9;
+}
+
+/* ─── Tone Contrast Rules: Dark Backgrounds ─── */
+.selectorBand[data-tone='dark'] {
+  color: var(--color-cream);
+}
+
+.selectorBand[data-tone='dark'] .infoEyebrow {
+  color: var(--color-lime);
+}
+
+.selectorBand[data-tone='dark'] .flavourName {
+  color: var(--color-white);
+}
+
+.selectorBand[data-tone='dark'] .flavourTagline {
+  color: var(--color-amber);
+}
+
+.selectorBand[data-tone='dark'] .flavourDesc {
+  color: rgba(248, 244, 227, 0.9);
+}
+
+.selectorBand[data-tone='dark'] .noteChip {
+  background-color: rgba(248, 244, 227, 0.12);
+  border: 1.5px solid rgba(248, 244, 227, 0.34);
+  color: var(--color-cream);
+}
+
+.selectorBand[data-tone='dark'] .factsBar {
+  background-color: rgba(20, 22, 24, 0.32);
+  border: 1.5px solid rgba(248, 244, 227, 0.25);
+}
+
+.selectorBand[data-tone='dark'] .factLabel {
+  color: rgba(248, 244, 227, 0.72);
+}
+
+.selectorBand[data-tone='dark'] .factValue {
+  color: var(--color-white);
+}
+
+.selectorBand[data-tone='dark'] .enquireBtn {
+  background-color: var(--color-amber);
+  color: var(--color-black);
+}
+
+.selectorBand[data-tone='dark'] .enquireBtn:hover {
+  background-color: var(--color-lime);
+}
+
+.selectorBand[data-tone='dark'] .numBtn {
+  background-color: rgba(20, 22, 24, 0.35);
+  border: 1.5px solid rgba(248, 244, 227, 0.45);
+  color: var(--color-cream);
+}
+
+.selectorBand[data-tone='dark'] .numBtn:hover {
+  background-color: rgba(248, 244, 227, 0.18);
+  border-color: var(--color-white);
+}
+
+.selectorBand[data-tone='dark'] .numBtnActive {
+  background-color: var(--color-amber);
+  border-color: var(--color-white);
+  color: var(--color-black);
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
+}
+
+/* ─── Tone Contrast Rules: Light / Bright Backgrounds ─── */
+.selectorBand[data-tone='light'] {
+  color: var(--ink-primary);
+}
+
+.selectorBand[data-tone='light'] .infoEyebrow,
+.selectorBand[data-tone='light'] .flavourTagline {
+  color: var(--color-black-deep);
+}
+
+.selectorBand[data-tone='light'] .flavourName {
+  color: var(--color-black-deep);
+}
+
+.selectorBand[data-tone='light'] .flavourDesc {
+  color: var(--ink-primary);
+}
+
+.selectorBand[data-tone='light'] .noteChip {
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid rgba(29, 31, 33, 0.28);
+  color: var(--ink-primary);
+}
+
+.selectorBand[data-tone='light'] .factsBar {
+  background-color: rgba(255, 255, 255, 0.72);
+  border: 1.5px solid rgba(29, 31, 33, 0.24);
+}
+
+.selectorBand[data-tone='light'] .factLabel {
+  color: rgba(29, 31, 33, 0.72);
+}
+
+.selectorBand[data-tone='light'] .factValue {
+  color: var(--ink-primary);
+}
+
+.selectorBand[data-tone='light'] .enquireBtn {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+}
+
+.selectorBand[data-tone='light'] .enquireBtn:hover {
+  background-color: var(--color-black-deep);
+  color: var(--color-white);
+}
+
+.selectorBand[data-tone='light'] .numBtn {
+  background-color: rgba(255, 255, 255, 0.65);
+  border: 1.5px solid rgba(29, 31, 33, 0.35);
+  color: var(--ink-primary);
+}
+
+.selectorBand[data-tone='light'] .numBtn:hover {
+  background-color: var(--color-white);
+  border-color: var(--color-black);
+}
+
+.selectorBand[data-tone='light'] .numBtnActive {
+  background-color: var(--color-charcoal);
+  border-color: var(--color-black-deep);
+  color: var(--color-cream);
+  transform: scale(1.1);
+  box-shadow: 0 6px 16px rgba(0, 0, 0, 0.24);
+}
+
+/* ─── 4. Bottom Charcoal Enquiry Band ─── */
+.ctaBand {
+  background-color: var(--color-charcoal);
+  color: var(--color-cream);
+  padding-block: clamp(56px, 6.5vw, 88px);
+  text-align: center;
+}
+
+.ctaInner {
+  max-width: 720px;
+  margin-inline: auto;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: var(--space-4);
+}
+
+.ctaTitle {
+  font-family: var(--font-display);
+  font-size: clamp(2.15rem, 4.4vw, 3.6rem);
+  color: var(--color-white);
+  text-shadow: var(--shadow-hero-text);
+}
+
+.ctaSub {
+  font-size: var(--text-lead);
+  font-weight: 500;
+  color: var(--ink-on-dark);
+}
+
+.ctaActions {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, auto));
+  justify-content: center;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+@media (max-width: 520px) {
+  .ctaActions {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 1024px) {
+  .heroGrid,
+  .showcaseGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .heroBand {
+    min-height: 100svh;
+    padding-block: clamp(28px, 4vw, 48px);
+  }
+
+  .heroVisualFrame {
+    justify-self: start;
+    max-width: 340px;
+  }
+
+  .heroImgBox {
+    max-height: 40svh;
+  }
+
+  .bottleStage {
+    height: clamp(240px, 36svh, 340px);
+    max-width: 320px;
+  }
+
+  .infoColumn {
+    height: auto;
+    min-height: auto;
+  }
+}
+
+@media (max-width: 640px) {
+  .factsBar {
+    grid-template-columns: 1fr;
+  }
+
+  .numBtn {
+    width: 36px;
+    height: 36px;
+    font-size: 0.9rem;
+  }
+
+  .enquireBtn {
+    width: 100%;
+  }
+}

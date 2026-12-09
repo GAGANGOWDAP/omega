@@ -1,0 +1,162 @@
+.heroWrap {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  min-height: 100svh;
+}
+
+.hero {
+  position: relative;
+  flex: 1 1 auto;
+  min-height: 0;
+  display: flex;
+  align-items: flex-end;
+  padding: 132px 0 clamp(36px, 5vw, 64px);
+  background-color: var(--color-charcoal);
+  overflow: hidden;
+}
+
+.bgImage {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 45%;
+  z-index: 0;
+}
+
+.scrim {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    180deg,
+    rgba(20, 22, 24, 0.28) 0%,
+    rgba(20, 22, 24, 0.42) 48%,
+    rgba(20, 22, 24, 0.86) 100%
+  );
+  z-index: 1;
+}
+
+.inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+}
+
+.content {
+  max-width: 760px;
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  animation: heroEnter 380ms var(--ease-editorial) both;
+}
+
+@keyframes heroEnter {
+  from {
+    opacity: 0.05;
+    transform: translate3d(0, 12px, 0);
+  }
+  to {
+    opacity: 1;
+    transform: translate3d(0, 0, 0);
+  }
+}
+
+.title {
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 7vw, 6.2rem);
+  font-weight: 400;
+  line-height: 0.96;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--color-white);
+  text-shadow: var(--shadow-hero-text);
+}
+
+.sub {
+  max-width: 54ch;
+  font-size: clamp(1rem, 1.3vw, 1.15rem);
+  line-height: 1.65;
+  color: var(--color-cream);
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-3);
+  margin-top: var(--space-2);
+}
+
+/* ─── Deepest Plum Marquee Strip (#3b1c2a) ─── */
+.marqueeBar {
+  background-color: var(--color-plum-deep);
+  color: var(--color-cream);
+  border-top: 2px solid var(--color-lime);
+  overflow: hidden;
+  padding: 0.7rem 0;
+}
+
+.marqueeTrack {
+  display: flex;
+  width: max-content;
+  animation: omegaMarquee 32s linear infinite;
+}
+
+.marqueeBar:hover .marqueeTrack,
+.marqueeBar:focus-within .marqueeTrack {
+  animation-play-state: paused;
+}
+
+.marqueeGroup {
+  display: flex;
+  align-items: center;
+  gap: var(--space-6);
+  padding-right: var(--space-6);
+  white-space: nowrap;
+  font-family: var(--font-condensed);
+  font-size: 0.92rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.marqueeDot {
+  color: var(--color-lime);
+}
+
+@keyframes omegaMarquee {
+  from {
+    transform: translateX(0);
+  }
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .marqueeTrack {
+    animation: none;
+    flex-wrap: wrap;
+    width: 100%;
+    justify-content: center;
+    padding-inline: var(--gutter);
+  }
+
+  .marqueeDuplicate {
+    display: none;
+  }
+}
+
+@media (max-width: 768px) {
+  .hero {
+    padding-top: 116px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero {
+    padding-top: 104px;
+    padding-bottom: 32px;
+  }
+}
