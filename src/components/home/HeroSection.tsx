@@ -1,6 +1,7 @@
 import Image from 'next/image';
 import { Container } from '@/components/ui/Container';
 import { ButtonLink } from '@/components/ui/Button';
+import { withBasePath } from '@/lib/site-config';
 import styles from './HeroSection.module.css';
 
 const MARQUEE_ITEMS = [
@@ -17,7 +18,7 @@ export function HeroSection() {
     <div className={styles.heroWrap}>
       <section className={styles.hero} aria-labelledby="home-hero-title">
         <Image
-          src="/images/editorial/dbb-7.webp"
+          src={withBasePath('/images/editorial/dbb-7.webp')}
           alt="Smoked amber cocktail presented over clear ice in dark bar lighting"
           width={1600}
           height={2400}

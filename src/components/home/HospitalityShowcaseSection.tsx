@@ -4,6 +4,7 @@ import { Container } from '@/components/ui/Container';
 import { ButtonLink } from '@/components/ui/Button';
 import { Reveal } from '@/components/ui/Reveal';
 import { CORE_SERVICES } from '@/data/services';
+import { withBasePath } from '@/lib/site-config';
 import styles from './HospitalityShowcaseSection.module.css';
 
 const SPOTLIGHT_PILLARS = [
@@ -11,7 +12,7 @@ const SPOTLIGHT_PILLARS = [
     title: 'Bar Consultancy & Setup',
     desc: 'Menu design, layout planning, vendor sourcing, and taproom launches built for service flow.',
     href: '/services/bar-consultancy',
-    image: '/images/editorial/dbb-14.webp',
+    image: withBasePath('/images/editorial/dbb-14.webp'),
     alt: 'Emerald cocktail served in a classic coupe glass on dark slate',
     frameClass: styles.frameLime,
     chips: ['Bar Consultancy', 'Bar & Taproom Setup'],
@@ -20,7 +21,7 @@ const SPOTLIGHT_PILLARS = [
     title: 'Events & Bartending',
     desc: 'Live cocktail stations, corporate gatherings, weddings, and dedicated bar teams.',
     href: '/services/event-organisation',
-    image: '/images/editorial/dbb-4.webp',
+    image: withBasePath('/images/editorial/dbb-4.webp'),
     alt: 'Amber sour cocktail in a ribbed coupe glass garnished with dried citrus',
     frameClass: styles.frameCoral,
     chips: ['Event Organisation', 'Bartending Teams'],
@@ -29,7 +30,7 @@ const SPOTLIGHT_PILLARS = [
     title: 'Omega Bartending Academy',
     desc: 'Six structured courses, weekend workshops, and hands-on beverage training.',
     href: '/academy',
-    image: '/images/editorial/dbb-5.webp',
+    image: withBasePath('/images/editorial/dbb-5.webp'),
     alt: 'Botanical purple cocktail served in a sculptural glass vessel',
     frameClass: styles.frameTeal,
     chips: ['6 Courses', 'Weekend Workshops'],
